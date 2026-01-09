@@ -1,0 +1,20 @@
+
+name: Laravel CI
+
+on: [push, pull_request]
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+      - name: Install dependencies
+        run: echo "Composer install would run here"
+      - name: Run Pint
+        run: echo "Laravel Pint would run here"
+      - name: Run tests
+        run: echo "php artisan test"

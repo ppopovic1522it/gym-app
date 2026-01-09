@@ -1,0 +1,22 @@
+
+models:
+  Member:
+    name: string
+    email: string
+    timestamps: true
+
+  Trainer:
+    name: string
+    specialty: string
+    timestamps: true
+
+  Membership:
+    type: string
+    price: decimal
+    timestamps: true
+
+  TrainingSession:
+    member_id: id
+    trainer_id: id
+    scheduled_at: datetime
+    timestamps: true
